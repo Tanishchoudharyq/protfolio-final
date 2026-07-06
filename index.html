@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tanish Choudhary — Web Developer</title>
+<meta name="description" content="Tanish Choudhary — self-taught web developer building with HTML, CSS, JavaScript and Python.">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- ===== LOADING SCREEN ===== -->
+<div id="loader" aria-hidden="true">
+  <div class="loader-inner">
+    <div class="loader-lines" id="loaderLines"></div>
+    <div class="loader-bar-track">
+      <div class="loader-bar-fill" id="loaderBar"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== NAV ===== -->
+<header class="navbar">
+  <a href="#home" class="logo"><span class="logo-bracket">&lt;</span>Tanish<span class="logo-bracket">/&gt;</span></a>
+
+  <nav class="tabbar" id="tabbar">
+    <a href="#home" class="tab active" data-target="home"><i class="fa-solid fa-house tab-icon"></i>home.html</a>
+    <a href="#about" class="tab" data-target="about"><i class="fa-solid fa-user tab-icon"></i>about.md</a>
+    <a href="#skills" class="tab" data-target="skills"><i class="fa-solid fa-code tab-icon"></i>skills.json</a>
+    <a href="#projects" class="tab" data-target="projects"><i class="fa-solid fa-diagram-project tab-icon"></i>projects.js</a>
+    <a href="#contact" class="tab" data-target="contact"><i class="fa-solid fa-terminal tab-icon"></i>contact.sh</a>
+  </nav>
+
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<main>
+  <!-- ===== HOME / HERO ===== -->
+  <section class="home" id="home">
+    <div class="home-glow" aria-hidden="true"></div>
+
+    <div class="home-content">
+      <p class="eyebrow">// available for freelance projects &amp; collaborations</p>
+      <h1>Hi, I'm <span class="accent">Tanish Choudhary</span></h1>
+      <p class="role-line"><span class="prompt">&gt;</span> <span id="typedRole"></span><span class="type-cursor">|</span></p>
+      <p class="lede">
+        I build websites end-to-end — structure with HTML, style with CSS, and bring things to
+        life with JavaScript and Python. Learning fast and shipping real projects along the way.
+      </p>
+
+      <div class="cta-row">
+        <a href="#contact" class="btn btn-primary">Hire Me</a>
+        <a href="#projects" class="btn btn-ghost">View Work</a>
+      </div>
+
+      <div class="social-icons">
+        <a href="https://www.instagram.com/_tanish.xo/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.linkedin.com/in/tanish-choudhary-b7904a413/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://wa.me/918641080256" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        <a href="tel:+918641080256" aria-label="Call Tanish"><i class="fas fa-phone-alt"></i></a>
+      </div>
+    </div>
+
+    <div class="home-visual">
+      <div class="editor-window">
+        <div class="editor-titlebar">
+          <span class="dot dot-a"></span><span class="dot dot-b"></span><span class="dot dot-c"></span>
+          <span class="editor-filename">developer.json</span>
+        </div>
+        <div class="editor-body">
+          <pre class="code-block"><code><span class="ln">1</span><span class="code-comment">// currently building this portfolio</span>
+<span class="ln">2</span><span class="code-kw">const</span> <span class="code-var">developer</span> = {
+<span class="ln">3</span>  <span class="code-prop">name</span>: <span class="code-str">"Tanish Choudhary"</span>,
+<span class="ln">4</span>  <span class="code-prop">stack</span>: [<span class="code-str">"HTML"</span>, <span class="code-str">"CSS"</span>, <span class="code-str">"JS"</span>, <span class="code-str">"Python"</span>],
+<span class="ln">5</span>  <span class="code-prop">learning</span>: <span class="code-kw">true</span>,
+<span class="ln">6</span>  <span class="code-prop">available</span>: <span class="code-kw">true</span>,
+<span class="ln">7</span>};</code></pre>
+        </div>
+      </div>
+
+      <figure class="profile-card">
+        <img src="death.jpg" alt="Portrait of Tanish Choudhary" loading="lazy">
+        <figcaption>profile.jpg</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about" id="about">
+    <p class="section-tag">about.md</p>
+    <h2>A bit about me</h2>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>
+          I'm a self-taught developer building my skills one project at a time.
+          I got into coding by tinkering — breaking things, fixing them, and figuring out how the web
+          actually works underneath the page.
+        </p>
+        <p>
+          Right now I focus on front-end work: clean HTML structure, styling with CSS, and adding
+          interactivity with JavaScript. I'm also learning Python for scripting and problem-solving
+          outside the browser. I like taking on real builds instead of just tutorials — this site is one of them.
+        </p>
+      </div>
+      <div class="about-stats">
+        <div class="stat-card">
+          <span class="stat-num">5+</span>
+          <span class="stat-label">Projects shipped</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">4+</span>
+          <span class="stat-label">Languages &amp; tools in progress</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">100%</span>
+          <span class="stat-label">Self-taught, project-driven</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section class="skills" id="skills">
+    <p class="section-tag">skills.json</p>
+    <h2>What I work with</h2>
+
+    <div class="skills-grid">
+      <div class="skill-group">
+        <h3><i class="fa-solid fa-code"></i> Languages</h3>
+        <div class="pill-row">
+          <span class="pill">HTML5</span>
+          <span class="pill">CSS3</span>
+          <span class="pill">JavaScript</span>
+          <span class="pill">Python</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3><i class="fa-solid fa-palette"></i> Design</h3>
+        <div class="pill-row">
+          <span class="pill">Responsive Layouts</span>
+          <span class="pill">UI Design</span>
+          <span class="pill">Web Design</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3><i class="fa-solid fa-arrow-trend-up"></i> Currently Learning</h3>
+        <div class="pill-row">
+          <span class="pill pill-outline">Git &amp; GitHub</span>
+          <span class="pill pill-outline">Backend Basics</span>
+          <span class="pill pill-outline">React</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Skills in Progress -->
+    <div class="skills-in-progress">
+      <p class="section-tag" style="margin-top:5rem;">skills_in_progress.json</p>
+      <h2>Skills in Progress</h2>
+      <div class="skills-grid">
+        <div class="skill-group skill-group-wip">
+          <h3><i class="fa-solid fa-shield-halved"></i> Cybersecurity Fundamentals</h3>
+          <div class="pill-row">
+            <span class="pill pill-outline pill-wip">Networking Basics</span>
+            <span class="pill pill-outline pill-wip">TCP/IP</span>
+            <span class="pill pill-outline pill-wip">Linux CLI</span>
+          </div>
+        </div>
+        <div class="skill-group skill-group-wip">
+          <h3><i class="fa-solid fa-bug"></i> Ethical Hacking &amp; Tools</h3>
+          <div class="pill-row">
+            <span class="pill pill-outline pill-wip">Kali Linux</span>
+            <span class="pill pill-outline pill-wip">Nmap</span>
+            <span class="pill pill-outline pill-wip">Wireshark</span>
+            <span class="pill pill-outline pill-wip">Burp Suite</span>
+          </div>
+        </div>
+        <div class="skill-group skill-group-wip">
+          <h3><i class="fa-solid fa-lock"></i> Security Concepts</h3>
+          <div class="pill-row">
+            <span class="pill pill-outline pill-wip">OWASP Top 10</span>
+            <span class="pill pill-outline pill-wip">CTF Challenges</span>
+            <span class="pill pill-outline pill-wip">OSINT</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section class="projects" id="projects">
+    <p class="section-tag">projects.js</p>
+    <h2>Selected work</h2>
+
+    <div class="projects-grid">
+
+      <article class="project-card">
+        <div class="project-icon"><i class="fa-solid fa-dollar-sign"></i></div>
+        <h3>Currency Converter</h3>
+        <p>A real-time currency converter built with JavaScript, pulling live exchange rates to convert between global currencies instantly.</p>
+        <div class="pill-row">
+          <span class="pill">HTML</span><span class="pill">CSS</span><span class="pill">JS</span><span class="pill">API</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/Tanishchoudharyq/currency-convertor" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i> Source Code</a>
+          <a href="https://tanishchoudharyq.github.io/currency-convertor/" target="_blank" rel="noopener" class="project-link project-link-live"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-icon"><i class="fa-solid fa-xmark"></i></div>
+        <h3>Tic-Tac-Toe</h3>
+        <p>Classic Tic-Tac-Toe game built with pure JavaScript — playable in-browser with win detection, turn switching, and restart logic.</p>
+        <div class="pill-row">
+          <span class="pill">HTML</span><span class="pill">CSS</span><span class="pill">JS</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/Tanishchoudharyq/tic-toe-game" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i> Source Code</a>
+          <a href="https://tanishchoudharyq.github.io/tic-toe-game/" target="_blank" rel="noopener" class="project-link project-link-live"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-icon"><i class="fa-solid fa-hand"></i></div>
+        <h3>Rock Paper Scissors</h3>
+        <p>Browser-based Rock Paper Scissors game with score tracking and instant result feedback against the computer.</p>
+        <div class="pill-row">
+          <span class="pill">HTML</span><span class="pill">CSS</span><span class="pill">JS</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/Tanishchoudharyq/game-of-paper-penci-and-sissor" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i> Source Code</a>
+          <a href="https://tanishchoudharyq.github.io/game-of-paper-penci-and-sissor/" target="_blank" rel="noopener" class="project-link project-link-live"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+        </div>
+      </article>
+
+      <article class="project-card project-card-beta">
+        <div class="project-icon"><i class="fa-solid fa-id-card"></i></div>
+        <h3>E-Card Generator <span class="badge-beta">Beta</span></h3>
+        <p>An e-card generator — still being actively worked on. Generates custom digital cards in the browser. Expect bugs and new features dropping soon.</p>
+        <div class="pill-row">
+          <span class="pill">HTML</span><span class="pill">CSS</span><span class="pill">JS</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/Tanishchoudharyq/e-caed-generator" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i> Source Code</a>
+          <a href="https://tanishchoudharyq.github.io/e-caed-generator/" target="_blank" rel="noopener" class="project-link project-link-live"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-icon"><i class="fa-solid fa-camera"></i></div>
+        <h3>Vishu Photography</h3>
+        <p>A photography showcase website — clean gallery layout built to display photos with style. Designed and coded from scratch.</p>
+        <div class="pill-row">
+          <span class="pill">HTML</span><span class="pill">CSS</span><span class="pill">JS</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/Tanishchoudharyq/vishuphotography" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i> Source Code</a>
+          <a href="https://tanishchoudharyq.github.io/vishuphotography/" target="_blank" rel="noopener" class="project-link project-link-live"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-icon"><i class="fa-solid fa-laptop-code"></i></div>
+        <h3>Personal Portfolio</h3>
+        <p>This site — designed and built from scratch with HTML, CSS and JavaScript, including the loading sequence and layout you're looking at right now.</p>
+        <div class="pill-row">
+          <span class="pill">HTML</span><span class="pill">CSS</span><span class="pill">JS</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/Tanishchoudharyq/vishuphotography" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i> GitHub</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact" id="contact">
+    <p class="section-tag">contact.sh</p>
+    <h2>Let's build something</h2>
+    <p class="contact-lede">Open to freelance work, collaborations, or just a chat about a project idea.</p>
+
+    <div class="contact-grid">
+      <a href="https://wa.me/918641080256" target="_blank" rel="noopener" class="contact-card">
+        <i class="fab fa-whatsapp"></i>
+        <span class="contact-label">WhatsApp</span>
+        <span class="contact-value">+91 86410 80256</span>
+      </a>
+      <a href="tel:+918641080256" class="contact-card">
+        <i class="fas fa-phone-alt"></i>
+        <span class="contact-label">Call Me</span>
+        <span class="contact-value">+91 86410 80256</span>
+      </a>
+      <a href="https://www.instagram.com/_tanish.xo/" target="_blank" rel="noopener" class="contact-card">
+        <i class="fab fa-instagram"></i>
+        <span class="contact-label">Instagram</span>
+        <span class="contact-value">@_tanish.xo</span>
+      </a>
+      <a href="https://www.linkedin.com/in/tanish-choudhary-b7904a413/" target="_blank" rel="noopener" class="contact-card">
+        <i class="fab fa-linkedin-in"></i>
+        <span class="contact-label">LinkedIn</span>
+        <span class="contact-value">tanish-choudhary</span>
+      </a>
+      <a href="https://github.com/Tanishchoudharyq" target="_blank" rel="noopener" class="contact-card">
+        <i class="fab fa-github"></i>
+        <span class="contact-label">GitHub (Dev)</span>
+        <span class="contact-value">Tanishchoudharyq</span>
+      </a>
+      <a href="https://github.com/Tanishchoudharyq/vishuphotography" target="_blank" rel="noopener" class="contact-card">
+        <i class="fab fa-github"></i>
+        <span class="contact-label">GitHub (Photography)</span>
+        <span class="contact-value">Tanishchoudharyq</span>
+      </a>
+    </div>
+
+    <a href="https://wa.me/918641080256" target="_blank" rel="noopener" class="btn btn-primary btn-large">Hire Me via WhatsApp</a>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>&copy; <span id="year"></span> Tanish Choudhary. Built line by line.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
